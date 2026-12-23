@@ -2,7 +2,7 @@
 
 **Fullstack Tech Lead** | Moscow, Russia · remote
 
-[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [Telegram](https://t.me/zela28) · [GitHub](https://github.com/Zela2520) · [Portfolio](https://zelenko-daniil.ru/en)
+[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [Telegram](https://t.me/zela28) · [GitHub](https://github.com/Zela2520) · [Portfolio](https://zela2520.github.io/en)
 
 ---
 

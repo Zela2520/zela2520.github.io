@@ -4,7 +4,7 @@
 
 [sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [Telegram](https://t.me/zela28)
 
-[Портфолио](https://zelenko-daniil.ru/) · [GitHub](https://github.com/Zela2520)
+[Портфолио](https://zela2520.github.io/) · [GitHub](https://github.com/Zela2520)
 
 ---
 

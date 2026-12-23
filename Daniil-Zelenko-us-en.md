@@ -2,7 +2,7 @@
 
 **Fullstack Tech Lead** | Moscow, Russia · Open to relocation to the US · Requires visa sponsorship
 
-[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [LinkedIn](https://www.linkedin.com/in/daniil-zelenko-610219281/) · [GitHub](https://github.com/Zela2520) · [Portfolio](https://zelenko-daniil.ru/en)
+[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [LinkedIn](https://www.linkedin.com/in/daniil-zelenko-610219281/) · [GitHub](https://github.com/Zela2520) · [Portfolio](https://zela2520.github.io/en)
 
 ---
 

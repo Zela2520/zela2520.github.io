@@ -2,7 +2,7 @@
 
 **Technical Product Manager** | Москва, Россия · удалённо
 
-[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [Telegram](https://t.me/zela28) · [GitHub](https://github.com/Zela2520) · [Портфолио](https://zelenko-daniil.ru/)
+[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [Telegram](https://t.me/zela28) · [GitHub](https://github.com/Zela2520) · [Портфолио](https://zela2520.github.io/)
 
 ---
 
