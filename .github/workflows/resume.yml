@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/resume.yml']
+    paths: ['.resume-revision']
 
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           export GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/github-host"
           revision=$(git ls-remote --exit-code git@github.com:Zela2520/Daniil.git refs/heads/main | cut -f1)
           [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
-          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+          if [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]]; then
             live=$(curl -fsS --max-time 20 "https://zela2520.github.io/revision.txt?run=$GITHUB_RUN_ID" || true)
             if [[ "$live" == "$revision" ]]; then exit 0; fi
           fi
