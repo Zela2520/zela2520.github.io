@@ -1,22 +1,22 @@
 # Daniil Zelenko
 
-**Fullstack Tech Lead** | Moscow, Russia · Open to relocation to the US · Requires visa sponsorship
+**Senior Fullstack Developer** | Moscow, Russia · Open to relocation to the US · Requires visa sponsorship
 
-[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [LinkedIn](https://www.linkedin.com/in/daniil-zelenko-610219281/) · [GitHub](https://github.com/Zela2520) · [Portfolio](https://zela2520.github.io/en)
+[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [LinkedIn](https://www.linkedin.com/in/daniil-zelenko-610219281/) · [github.com/Zela2520](https://github.com/Zela2520) · [Portfolio](https://zela2520.github.io/en)
 
 ---
 
-Senior fullstack engineer acting as tech lead, 6 years in fintech, EdTech and GenAI. At Sber, I lead the IDP Studio frontend team of 3–4: planning, releases, architecture and quality; the platform redesign shipped on schedule along with 6 product areas. Previously led a frontend team of 3 in EdTech. I run technical interviews and mentor at VK Education.
+I specialize in frontend development with React, TypeScript and Next.js. Since 2020 I have built web applications in fintech, EdTech and GenAI. At Sber I own frontend architecture and releases for IDP Studio. I also build APIs in Node.js and Python, interview engineers and mentor developers.
 
 ## Skills
 
-**Frontend:** React, TypeScript, Next.js, RTK Query, TanStack Query, GraphQL
+**Frontend:** React, TypeScript, Next.js, JavaScript, HTML, CSS, RTK Query, TanStack Query
 
 **Backend:** Node.js, NestJS, Strapi, Python / FastAPI, PostgreSQL, MongoDB, Redis
 
 **Quality & delivery:** Vitest, MSW, Playwright, Docker, GitLab CI
 
-**Architecture & AI:** FSD, microfrontends, SSE, Claude Code, Codex, subagents, MCP
+**Architecture & APIs:** FSD, microfrontends, REST, GraphQL, SSE
 
 ## Experience
 
@@ -24,13 +24,13 @@ Senior fullstack engineer acting as tech lead, 6 years in fintech, EdTech and Ge
 
 IDP Studio at Sberbank, Russia's largest bank: a no-code platform for RAG scenarios and LLM skills built on GigaChat, Sber's large language model. Joined through an internal transfer from SberTech.
 
-- Lead a frontend team of 3–4 engineers: sprints, releases and hotfixes. The platform redesign shipped on schedule in Q2 2026, and we delivered 6 product areas, including GenAI and document OCR.
+- I lead 3–4 frontend engineers and plan sprints and releases. We shipped the redesigned IDP Studio interface on schedule in Q2 2026.
 
-- Set the frontend architecture for the redesign (Feature-Sliced Design) and enforced it with a CI gate on jscpd, knip and dependency-cruiser, so the team stops adding duplicates, dead code and layer violations.
+- Implemented live LLM responses over SSE, preserving event order and notifying users when a connection times out.
 
-- Restored the team's test pipeline: brought 4,155 dormant unit tests back into CI, cut the full release run from 650 to 277 s, and related tests now run on every commit in ~10 s.
+- Restored 4,155 unit tests in CI and cut the full run from 650 to 277 seconds. Related tests run in about 10 seconds per commit.
 
-- Built the team's AI toolkit: project rules (CLAUDE.md, AGENTS.md), shared subagents, skills, hooks and MCP; taught the engineers to run tasks with parallel agents in git worktrees.
+- Implemented BI archive exports and Superset dashboard integration in FastAPI, caching guest tokens in Redis.
 
 **Stack:** React, TypeScript, RTK Query, Vite, Vitest, Playwright, FastAPI, Redis.
 
@@ -38,23 +38,21 @@ IDP Studio at Sberbank, Russia's largest bank: a no-code platform for RAG scenar
 
 Sber's in-house technology company: a data replication admin panel and a data integrator.
 
-- Introduced Feature-Sliced Design and moved the interfaces from MUI to Sber's corporate design system: task lead time dropped by 20%.
+- Migrated the data integrator to microfrontends so teams could deploy their modules independently.
 
-### Frontend Developer, Team Lead frontend · NEXTEPIC · Sep 2021 – Sep 2023
+### Frontend Developer / Frontend Team Lead · NEXTEPIC · Sep 2021 – Sep 2023
 
 An EdTech online course platform on Next.js: courses, video, quizzes.
 
-- Led a frontend team of 3 developers; split the frontend into course, video and quiz modules, so new features ship 1.5–2 times faster.
+- Led three frontend developers. We split the application into course, video and assessment modules.
 
-- Moved the course module from REST to GraphQL and Apollo Client: course pages load 68% faster, in 1.2 s; sign-up conversion grew by 25%.
+- Built a Node.js and GraphQL BFF that aggregates course and lesson data from multiple services for the Next.js frontend.
 
 **Stack:** Next.js, TypeScript, GraphQL, Apollo, Node.js, WebSocket, Storybook.
 
 ### Frontend Developer · Innotech Group · Sep 2020 – Sep 2021
 
-Customer portal of a digital banking platform.
-
-- Added offline support and push notifications to the customer account area, increasing DAU by 6%.
+- Added offline access and push notifications to the banking portal. Virtualized the transaction table with react-window.
 
 ## Project · freelance, 2025 – Present
 

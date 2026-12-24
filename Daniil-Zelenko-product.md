@@ -2,7 +2,7 @@
 
 **Technical Product Manager** | Москва, Россия · удалённо
 
-[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [Telegram](https://t.me/zela28) · [GitHub](https://github.com/Zela2520) · [Портфолио](https://zela2520.github.io/)
+[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [@zela28](https://t.me/zela28) · [github.com/Zela2520](https://github.com/Zela2520) · [Портфолио](https://zela2520.github.io/)
 
 ---
 
@@ -36,7 +36,7 @@ IDP Studio — no-code платформа для проектирования, �
 
 - Перевёл интерфейсы на корпоративную дизайн-систему и Feature-Sliced Design: lead time задач сократился на 20%.
 
-### Frontend Developer, Team Lead frontend · NEXTEPIC · 09.2021 – 09.2023
+### Frontend Developer / Frontend Team Lead · NEXTEPIC · 09.2021 – 09.2023
 
 EdTech-платформа онлайн-курсов. Руководил frontend-командой из 3 разработчиков.
 

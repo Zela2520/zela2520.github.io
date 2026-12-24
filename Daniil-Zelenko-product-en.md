@@ -2,7 +2,7 @@
 
 **Technical Product Manager** | Moscow, Russia · remote
 
-[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [Telegram](https://t.me/zela28) · [GitHub](https://github.com/Zela2520) · [Portfolio](https://zela2520.github.io/en)
+[sugarbearzela@gmail.com](mailto:sugarbearzela@gmail.com) · [+7 916 555-50-55](tel:+79165555055) · [@zela28](https://t.me/zela28) · [github.com/Zela2520](https://github.com/Zela2520) · [Portfolio](https://zela2520.github.io/en)
 
 ---
 
@@ -36,7 +36,7 @@ A data replication admin panel and a data integrator.
 
 - Moved the interfaces to the corporate design system and Feature-Sliced Design: task lead time dropped by 20%.
 
-### Frontend Developer, Team Lead frontend · NEXTEPIC · Sep 2021 – Sep 2023
+### Frontend Developer / Frontend Team Lead · NEXTEPIC · Sep 2021 – Sep 2023
 
 An EdTech online course platform. Led a frontend team of 3 developers.
 
